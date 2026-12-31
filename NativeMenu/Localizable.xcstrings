@@ -1,0 +1,2366 @@
+{
+  "sourceLanguage" : "zh-Hans",
+  "strings" : {
+    "保存原图标（可选）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save original icons (optional)"
+          }
+        }
+      }
+    },
+    "授权屏幕录制" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow Screen Recording"
+          }
+        }
+      }
+    },
+    "允许屏幕录制后，iLand 会在拖动前预览菜单栏图标，仅将收纳的图标保存在本机。不录音，跳过也能收纳。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Screen Recording lets iLand prepare menu bar icons before you drag. Only added icons are saved on this Mac. No audio is recorded. You can skip this permission."
+          }
+        }
+      }
+    },
+    "菜单栏图标缓存 · 屏幕录制权限…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cache menu bar icons · Screen Recording access…"
+          }
+        }
+      }
+    },
+    "%lld%%" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        }
+      }
+    },
+    "A · 三峰" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A · Three peaks"
+          }
+        }
+      }
+    },
+    "B · 中央主峰" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "B · Center peak"
+          }
+        }
+      }
+    },
+    "Stats · 上传 %@ · 下载 %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stats · Upload %@ · Download %@"
+          }
+        }
+      }
+    },
+    "iLand 收纳诊断" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iLand Menu Bar Diagnostics"
+          }
+        }
+      }
+    },
+    "iLand 设置" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iLand Settings"
+          }
+        }
+      }
+    },
+    "⌘ 拖入不可用，请检查辅助功能权限" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌘-drag unavailable. Check Accessibility access."
+          }
+        }
+      }
+    },
+    "上一步" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back"
+          }
+        }
+      }
+    },
+    "上一首" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Previous Track"
+          }
+        }
+      }
+    },
+    "上次收纳意外中断，请在设置 → 菜单栏恢复收纳" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiding was interrupted. Resume in Settings → Menu Bar."
+          }
+        }
+      }
+    },
+    "上次检查：%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last checked: %@"
+          }
+        }
+      }
+    },
+    "下一步" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next"
+          }
+        }
+      }
+    },
+    "下一首" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next Track"
+          }
+        }
+      }
+    },
+    "从灵动岛移除" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove from iLand"
+          }
+        }
+      }
+    },
+    "位置" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Position"
+          }
+        }
+      }
+    },
+    "使用与权限…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guide & Permissions…"
+          }
+        }
+      }
+    },
+    "使用电池" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On Battery"
+          }
+        }
+      }
+    },
+    "保留原图标" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep original"
+          }
+        }
+      }
+    },
+    "入口 %lld · 选择隐藏 %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Items %lld · Selected to hide %lld"
+          }
+        }
+      }
+    },
+    "关于" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About"
+          }
+        }
+      }
+    },
+    "关闭" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        }
+      }
+    },
+    "兼容收纳" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compatibility mode"
+          }
+        }
+      }
+    },
+    "兼容收纳（实验）会调整菜单栏顺序。打开部分弹窗时，原图标会短暂出现。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Experimental compatibility mode reorders icons. Some popovers briefly reveal hidden icons."
+          }
+        }
+      }
+    },
+    "分区展开" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Separate"
+          }
+        }
+      }
+    },
+    "切换系统音频输出" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch audio output"
+          }
+        }
+      }
+    },
+    "匹配本地 UTF-8 文件「歌手 - 歌名.lrc」或「歌名.lrc」。歌词显示在歌手位置，负值表示延后。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use local UTF-8 files named “Artist - Title.lrc” or “Title.lrc”. Lyrics replace the artist line. A negative offset delays them."
+          }
+        }
+      }
+    },
+    "单行歌词" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Single-line lyrics"
+          }
+        }
+      }
+    },
+    "原图标仍在菜单栏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Original still visible in the menu bar"
+          }
+        }
+      }
+    },
+    "发现新版本 %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version %@ available"
+          }
+        }
+      }
+    },
+    "取消" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "取消固定" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unpin"
+          }
+        }
+      }
+    },
+    "可在下方逐个选择要隐藏的图标。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose which icons to hide below."
+          }
+        }
+      }
+    },
+    "右 %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L %@"
+          }
+        }
+      }
+    },
+    "右侧" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Right"
+          }
+        }
+      }
+    },
+    "合并展开" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Combined"
+          }
+        }
+      }
+    },
+    "固定展开" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep expanded"
+          }
+        }
+      }
+    },
+    "图标已加入灵动岛" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icon added to the island"
+          }
+        }
+      }
+    },
+    "在「%@」中允许 iLand 操作菜单栏图标。音乐和宠物无需此权限。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In %@, allow iLand to control menu bar icons. Music and pets work without this permission."
+          }
+        }
+      }
+    },
+    "在屏幕顶部收纳图标、控制音乐，\n还有一只小猫陪你。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep icons and music controls at the top of your screen,\nwith a little cat for company."
+          }
+        }
+      }
+    },
+    "在系统设置中批准登录启动…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow in System Settings…"
+          }
+        }
+      }
+    },
+    "复制诊断报告" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy Diagnostic Report"
+          }
+        }
+      }
+    },
+    "多屏收纳（实验）共用一份列表，请从灵动岛所在屏幕拖入。图标顺序可能改变，打开部分弹窗时原图标会短暂出现。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Displays share one list (experimental). Drag icons in on the display with the island. Icon order may change, and some popovers briefly reveal hidden icons."
+          }
+        }
+      }
+    },
+    "大写锁定" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caps Lock"
+          }
+        }
+      }
+    },
+    "媒体组件暂不可用" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Media controls unavailable"
+          }
+        }
+      }
+    },
+    "宠物" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pet"
+          }
+        }
+      }
+    },
+    "封面取色" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use artwork colors"
+          }
+        }
+      }
+    },
+    "尚未添加图标" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No icons added yet"
+          }
+        }
+      }
+    },
+    "展开后，点左上角的齿轮进入设置。也可以从「应用程序」重新打开 iLand。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Click the gear at the top left of the open island for settings. You can also reopen iLand from Applications."
+          }
+        }
+      }
+    },
+    "展开方式" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expand"
+          }
+        }
+      }
+    },
+    "左 %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "R %@"
+          }
+        }
+      }
+    },
+    "左侧" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Left"
+          }
+        }
+      }
+    },
+    "已停止" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stopped"
+          }
+        }
+      }
+    },
+    "已关闭" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Off"
+          }
+        }
+      }
+    },
+    "已取消静音" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unmuted"
+          }
+        }
+      }
+    },
+    "已在灵动岛中" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Already in iLand"
+          }
+        }
+      }
+    },
+    "已复制" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copied"
+          }
+        }
+      }
+    },
+    "已开启" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On"
+          }
+        }
+      }
+    },
+    "已开启合并展开。把指针移到屏幕顶部中央，收纳和播放器会一起展开。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Combined view is on. Move the pointer to the top center of your screen to see icons and playback controls together."
+          }
+        }
+      }
+    },
+    "已授权" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allowed"
+          }
+        }
+      }
+    },
+    "已接通电源" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plugged In"
+          }
+        }
+      }
+    },
+    "已断开" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disconnected"
+          }
+        }
+      }
+    },
+    "已暂停隐藏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiding paused"
+          }
+        }
+      }
+    },
+    "已暂停隐藏，但无法保存暂停状态" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiding paused, but the pause could not be saved"
+          }
+        }
+      }
+    },
+    "已暂停隐藏，请在菜单栏设置中重试" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiding paused. Try again in Menu Bar settings."
+          }
+        }
+      }
+    },
+    "已暂停隐藏，请在设置中重试" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiding paused. Try again in Settings."
+          }
+        }
+      }
+    },
+    "已解除隐藏，但保存失败，请重试" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icons restored. Couldn’t save changes. Try again."
+          }
+        }
+      }
+    },
+    "已连接" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connected"
+          }
+        }
+      }
+    },
+    "已选择隐藏 %lld 个图标" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icons selected to hide · %lld"
+          }
+        }
+      }
+    },
+    "已隐藏（位置已核实）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hidden (position verified)"
+          }
+        }
+      }
+    },
+    "已静音" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muted"
+          }
+        }
+      }
+    },
+    "应用未运行" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App not running"
+          }
+        }
+      }
+    },
+    "应用未运行或存在多个实例" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App not running or multiple instances found"
+          }
+        }
+      }
+    },
+    "开发版" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Development Build"
+          }
+        }
+      }
+    },
+    "开发版仅检查这台 Mac 上的本地更新。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This development build only checks for updates on this Mac."
+          }
+        }
+      }
+    },
+    "开始使用" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Get Started"
+          }
+        }
+      }
+    },
+    "当前接收内测版更新。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You’re receiving beta updates."
+          }
+        }
+      }
+    },
+    "当前环境暂不支持收纳" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiding unavailable in this environment"
+          }
+        }
+      }
+    },
+    "律动样式" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visualizer style"
+          }
+        }
+      }
+    },
+    "恢复收纳" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resume Hiding"
+          }
+        }
+      }
+    },
+    "恢复收纳后，可重新选择要隐藏的图标。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resume hiding to choose icons again."
+          }
+        }
+      }
+    },
+    "所有应用的隐藏选择都会清除，包括未运行的应用。岛内图标和排序会保留，以后需要逐个重新选择要隐藏的图标。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This clears hiding preferences for all apps, including those that aren’t running. Your icons and their order in iLand will stay the same. You’ll need to choose which icons to hide again."
+          }
+        }
+      }
+    },
+    "打开播放器" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Player"
+          }
+        }
+      }
+    },
+    "打开辅助功能设置" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Accessibility Settings"
+          }
+        }
+      }
+    },
+    "拖到菜单栏放回，其他位置松开取消" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drag to the menu bar to restore. Release elsewhere to cancel."
+          }
+        }
+      }
+    },
+    "拖进灵动岛添加 · 移到外面松开取消" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drag into the island to add · Release outside to cancel"
+          }
+        }
+      }
+    },
+    "按住 ⌘ 拖入或排序。放回菜单栏会保留岛内入口，点减号可移除。\n找不到灵动岛时，从「应用程序」再次打开 iLand 即可回到这里。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌘-drag to add or reorder icons. Restoring an icon to the menu bar keeps it in iLand. Click − to remove it.\nCan’t find the island? Open iLand again from Applications to return here."
+          }
+        }
+      }
+    },
+    "按住 ⌘ 拖动图标可以排序，拖回菜单栏就能移出。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold ⌘ and drag to reorder icons or move one back to the menu bar to remove it from the island."
+          }
+        }
+      }
+    },
+    "按住 ⌘，将菜单栏图标拖到这里" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold ⌘ and drag a menu bar icon here"
+          }
+        }
+      }
+    },
+    "按住 ⌘，把第三方应用的菜单栏图标拖进灵动岛，看到「松开添加」后松手。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold ⌘ and drag a third-party app’s menu bar icon onto the island. Let go when you see “Release to add”."
+          }
+        }
+      }
+    },
+    "按列表顺序编号，不含应用名称和路径。只复制到剪贴板，不会自动发送。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entries are numbered in list order. App names and paths are omitted. The report is copied to the clipboard and never sent automatically."
+          }
+        }
+      }
+    },
+    "播放顺序" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playback Order"
+          }
+        }
+      }
+    },
+    "顺序播放" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play in Order"
+          }
+        }
+      }
+    },
+    "单曲循环" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repeat One"
+          }
+        }
+      }
+    },
+    "列表循环" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repeat All"
+          }
+        }
+      }
+    },
+    "随机播放" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shuffle"
+          }
+        }
+      }
+    },
+    "无法切换播放顺序" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t change order"
+          }
+        }
+      }
+    },
+    "播放" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play"
+          }
+        }
+      }
+    },
+    "播放时显示封面和自然律动，展开后可控制播放和切换系统音频输出。律动根据播放进度模拟，不采集音频。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show artwork and a simulated visualizer during playback. Expand to control playback and switch audio outputs. The animation follows playback progress. No audio is captured."
+          }
+        }
+      }
+    },
+    "播放音乐时，把指针移到左侧封面或右侧律动上，就能控制播放。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "While music plays, hover over the artwork on the left or the waveform on the right to open playback controls."
+          }
+        }
+      }
+    },
+    "收纳已中断，按住 ⌘ 重新拖入以恢复" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiding interrupted. Hold ⌘ and drag in again to resume."
+          }
+        }
+      }
+    },
+    "收纳失败，已暂停隐藏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t organize icons. Hiding paused."
+          }
+        }
+      }
+    },
+    "收纳已停止" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Organization stopped"
+          }
+        }
+      }
+    },
+    "收纳已暂停，请在辅助功能中允许 iLand" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiding paused. Allow iLand in Accessibility."
+          }
+        }
+      }
+    },
+    "收纳第一个图标" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add your first icon"
+          }
+        }
+      }
+    },
+    "收纳记录异常，已停止写入。请检查文件后重启 iLand。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saving paused. Check the menu bar items file and restart iLand."
+          }
+        }
+      }
+    },
+    "收纳选择和排序已保留。点「恢复收纳」可重新隐藏。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your choices and icon order are saved. Click “Resume Hiding” to hide the icons again."
+          }
+        }
+      }
+    },
+    "收起时小猫会探头，展开时会趴下看图标，闲久了还会打盹。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The kitten peeks out when iLand is closed. Open iLand and it settles in to watch the icons, then dozes off after a while."
+          }
+        }
+      }
+    },
+    "放回菜单栏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show in Menu Bar"
+          }
+        }
+      }
+    },
+    "无封面" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Artwork"
+          }
+        }
+      }
+    },
+    "无法保存入口" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t save the item"
+          }
+        }
+      }
+    },
+    "无法保存恢复标记，未添加入口" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t save recovery state. Item not added."
+          }
+        }
+      }
+    },
+    "无法切换输出设备" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t switch audio outputs"
+          }
+        }
+      }
+    },
+    "无法单独隐藏，已保留原图标" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can’t hide separately. Original icon kept."
+          }
+        }
+      }
+    },
+    "无法启动更新服务" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The updater couldn’t start."
+          }
+        }
+      }
+    },
+    "无法唤起播放器" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t open the player"
+          }
+        }
+      }
+    },
+    "无法唯一识别该第三方图标" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can’t uniquely identify this app’s icon"
+          }
+        }
+      }
+    },
+    "无法展开菜单栏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t expand the menu bar"
+          }
+        }
+      }
+    },
+    "无法更改登录项，请确认 iLand 已安装到「应用程序」" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can’t change login items. Make sure iLand is in Applications."
+          }
+        }
+      }
+    },
+    "无法清除恢复标记，已暂停隐藏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can’t clear recovery state. Hiding paused."
+          }
+        }
+      }
+    },
+    "无法确认原图标已移出屏幕" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t verify that the original icon is offscreen"
+          }
+        }
+      }
+    },
+    "无法确认目标，已跳过" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t identify the item. Skipped."
+          }
+        }
+      }
+    },
+    "无法确认隐藏，已保留原图标" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiding unconfirmed. Original icon kept."
+          }
+        }
+      }
+    },
+    "无法读取系统菜单栏布局" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t read the system menu bar layout"
+          }
+        }
+      }
+    },
+    "无法调节当前设备音量" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can’t adjust the volume on this device"
+          }
+        }
+      }
+    },
+    "显示全部原图标" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show All Icons"
+          }
+        }
+      }
+    },
+    "显示器" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Display"
+          }
+        }
+      }
+    },
+    "显示器 %lld · 辅助功能%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Displays %lld · Accessibility %@"
+          }
+        }
+      }
+    },
+    "显示播放器" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show Player"
+          }
+        }
+      }
+    },
+    "显示收纳图标" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show Menu Bar Icons"
+          }
+        }
+      }
+    },
+    "暂停" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause"
+          }
+        }
+      }
+    },
+    "暂停隐藏会保留收纳选择和排序。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pausing keeps your choices and icon order."
+          }
+        }
+      }
+    },
+    "有可用更新" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Update available"
+          }
+        }
+      }
+    },
+    "有多个菜单栏入口，无法单独隐藏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Multiple menu bar items. Can’t hide separately."
+          }
+        }
+      }
+    },
+    "有多个运行实例，无法确定来源" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Several instances running. Source unclear."
+          }
+        }
+      }
+    },
+    "未开启隐藏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiding off"
+          }
+        }
+      }
+    },
+    "未找到可用的输出设备" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No audio outputs available"
+          }
+        }
+      }
+    },
+    "未找到唯一的来源进程" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t identify a unique source process"
+          }
+        }
+      }
+    },
+    "未找到菜单栏入口，请检查应用的菜单栏设置" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Item not found. Check the app’s menu bar settings."
+          }
+        }
+      }
+    },
+    "未授权" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not allowed"
+          }
+        }
+      }
+    },
+    "未授权，收纳已暂停" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Access required. Hiding paused."
+          }
+        }
+      }
+    },
+    "未确认弹窗变化" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t verify a popover change"
+          }
+        }
+      }
+    },
+    "未确认箭头展开，请检查菜单栏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check whether the menu bar arrow expanded"
+          }
+        }
+      }
+    },
+    "未能复制，点此重试" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy failed. Click to retry."
+          }
+        }
+      }
+    },
+    "未能确认图标位置，已暂停隐藏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icon position unknown. Hiding paused."
+          }
+        }
+      }
+    },
+    "未设置隐藏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No icons selected to hide"
+          }
+        }
+      }
+    },
+    "未运行" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not running"
+          }
+        }
+      }
+    },
+    "未连接" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not connected"
+          }
+        }
+      }
+    },
+    "未选择歌词文件夹" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No lyrics folder selected"
+          }
+        }
+      }
+    },
+    "海盐薄荷" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seafoam"
+          }
+        }
+      }
+    },
+    "松开放回菜单栏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Release to restore to the menu bar"
+          }
+        }
+      }
+    },
+    "松开以恢复收纳" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Release to resume hiding"
+          }
+        }
+      }
+    },
+    "松开添加" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Release to add"
+          }
+        }
+      }
+    },
+    "查看更新…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View Update…"
+          }
+        }
+      }
+    },
+    "检查更新…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check for Updates…"
+          }
+        }
+      }
+    },
+    "欢迎使用 iLand" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to iLand"
+          }
+        }
+      }
+    },
+    "歌词提前量  %@ 秒" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyrics offset  %@ s"
+          }
+        }
+      }
+    },
+    "正在充电" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charging"
+          }
+        }
+      }
+    },
+    "正在播放" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Now Playing"
+          }
+        }
+      }
+    },
+    "正在整理菜单栏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Organizing the menu bar"
+          }
+        }
+      }
+    },
+    "正在整理菜单栏，请稍后再试" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Organizing the menu bar. Try again shortly."
+          }
+        }
+      }
+    },
+    "正在生成…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generating…"
+          }
+        }
+      }
+    },
+    "正在重新定位菜单栏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Locating the menu bar again"
+          }
+        }
+      }
+    },
+    "此系统的隐藏接口不可用" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiding is unavailable on this system"
+          }
+        }
+      }
+    },
+    "此设备不支持调音量" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This device doesn’t support volume control"
+          }
+        }
+      }
+    },
+    "每天检查一次。开启自动安装后，更新会在退出 iLand 时安装。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checks once a day. With automatic installation on, updates install when you quit iLand."
+          }
+        }
+      }
+    },
+    "每次点击切换一个示例" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Click to cycle through examples"
+          }
+        }
+      }
+    },
+    "没有可用显示器，已暂停隐藏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No display available. Hiding paused."
+          }
+        }
+      }
+    },
+    "清除" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear"
+          }
+        }
+      }
+    },
+    "清除全部隐藏设置…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear All Hiding Preferences…"
+          }
+        }
+      }
+    },
+    "清除全部隐藏设置？" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear all hiding preferences?"
+          }
+        }
+      }
+    },
+    "清除设置" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear Settings"
+          }
+        }
+      }
+    },
+    "灵动岛" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Island"
+          }
+        }
+      }
+    },
+    "灵动提示" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show Alerts"
+          }
+        }
+      }
+    },
+    "点击歌名或封面打开播放器。双指左右滑动切歌，拖动音量条或使用滚轮调节系统音量。拖动进度条预览，松开后跳转。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Click the title or artwork to open the player. Swipe left or right with two fingers to change tracks. Drag the volume slider or scroll to adjust system volume. Drag the progress bar to preview a position and release to jump there."
+          }
+        }
+      }
+    },
+    "版本 %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version %@"
+          }
+        }
+      }
+    },
+    "状态未知" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown status"
+          }
+        }
+      }
+    },
+    "登录时启动" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open at Login"
+          }
+        }
+      }
+    },
+    "皮肤" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appearance"
+          }
+        }
+      }
+    },
+    "移到岛外松开取消" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Release outside the island to cancel"
+          }
+        }
+      }
+    },
+    "移除%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove %@"
+          }
+        }
+      }
+    },
+    "稍后再说" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maybe later"
+          }
+        }
+      }
+    },
+    "管理图标" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manage Icons"
+          }
+        }
+      }
+    },
+    "系统" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System"
+          }
+        }
+      }
+    },
+    "系统事件" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System Events"
+          }
+        }
+      }
+    },
+    "系统尚未记录图标位置" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The system hasn’t saved the icon position yet"
+          }
+        }
+      }
+    },
+    "系统已接受请求，未读到原图标" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Request accepted. Original icon not found."
+          }
+        }
+      }
+    },
+    "系统已接受隐藏请求" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The system accepted the request to hide the icon"
+          }
+        }
+      }
+    },
+    "系统限制" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System restrictions"
+          }
+        }
+      }
+    },
+    "系统音量" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System Volume"
+          }
+        }
+      }
+    },
+    "系统音量 %lld%%" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System Volume %lld%%"
+          }
+        }
+      }
+    },
+    "网速" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Network Speed"
+          }
+        }
+      }
+    },
+    "背景透明度" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Background Transparency"
+          }
+        }
+      }
+    },
+    "自动下载并安装" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatically download and install"
+          }
+        }
+      }
+    },
+    "自动检查更新" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatically check for updates"
+          }
+        }
+      }
+    },
+    "落日珊瑚" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coral Sunset"
+          }
+        }
+      }
+    },
+    "菜单栏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menu Bar"
+          }
+        }
+      }
+    },
+    "菜单栏已展开，仍未找到该入口" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menu bar expanded. Item still not found."
+          }
+        }
+      }
+    },
+    "菜单项已失效或无法执行" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menu item unavailable or can’t be activated"
+          }
+        }
+      }
+    },
+    "星夜鸢尾" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Midnight Iris"
+          }
+        }
+      }
+    },
+    "要退出 iLand 吗？" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quit iLand?"
+          }
+        }
+      }
+    },
+    "认识你的灵动岛" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explore your island"
+          }
+        }
+      }
+    },
+    "设置" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        }
+      }
+    },
+    "试试把指针移到屏幕顶部中央，看看收纳的图标。移开就会收起。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move the pointer to the top center of your screen to see your icons. Move it away to close the island."
+          }
+        }
+      }
+    },
+    "试试拖入一个图标" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try dragging in an icon"
+          }
+        }
+      }
+    },
+    "语言" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Language"
+          }
+        }
+      }
+    },
+    "请检查箭头是否已收起" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check whether the arrow has collapsed"
+          }
+        }
+      }
+    },
+    "跟随系统" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Follow System"
+          }
+        }
+      }
+    },
+    "跳过" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip"
+          }
+        }
+      }
+    },
+    "软件更新" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Software Update"
+          }
+        }
+      }
+    },
+    "辅助功能" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accessibility"
+          }
+        }
+      }
+    },
+    "辅助功能未授权" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accessibility access required"
+          }
+        }
+      }
+    },
+    "辅助功能未授权，已暂停隐藏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accessibility access required. Hiding paused."
+          }
+        }
+      }
+    },
+    "运行中" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Running"
+          }
+        }
+      }
+    },
+    "退出 iLand" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quit iLand"
+          }
+        }
+      }
+    },
+    "退出后，iLand 隐藏的图标会自动回到系统菜单栏。下次打开时会保留你的收纳设置和排序。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icons hidden by iLand will automatically return to the menu bar when you quit. Your choices and icon order will be saved for next time."
+          }
+        }
+      }
+    },
+    "选择你的宠物" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose your pet"
+          }
+        }
+      }
+    },
+    "选择文件夹…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose Folder…"
+          }
+        }
+      }
+    },
+    "选择隐藏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selected to hide"
+          }
+        }
+      }
+    },
+    "通用" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "General"
+          }
+        }
+      }
+    },
+    "重新查看引导" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Replay the tour"
+          }
+        }
+      }
+    },
+    "重试" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retry"
+          }
+        }
+      }
+    },
+    "隐私与安全" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy & Security"
+          }
+        }
+      }
+    },
+    "隐私与安全性 → 辅助功能" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy & Security → Accessibility"
+          }
+        }
+      }
+    },
+    "隐藏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hidden"
+          }
+        }
+      }
+    },
+    "隐藏原图标" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hide Original"
+          }
+        }
+      }
+    },
+    "隐藏请求未应用" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiding request not applied"
+          }
+        }
+      }
+    },
+    "需要辅助功能权限" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accessibility permission needed"
+          }
+        }
+      }
+    },
+    "音乐" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Music"
+          }
+        }
+      }
+    },
+    "音乐外观" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Music Appearance"
+          }
+        }
+      }
+    },
+    "音频输出" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio Output"
+          }
+        }
+      }
+    },
+    "预览" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preview"
+          }
+        }
+      }
+    },
+    "麦克风" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Microphone"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

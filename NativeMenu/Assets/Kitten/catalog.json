@@ -1,0 +1,17 @@
+{
+  "source": { "patch": "58d6c2", "shadow": "26998f" },
+  "skins": [
+    { "id": "seafoam", "title": "海盐薄荷", "patch": "58d6c2", "shadow": "26998f" },
+    { "id": "coral", "title": "落日珊瑚", "patch": "ff9774", "shadow": "d56259" },
+    { "id": "iris", "title": "星夜鸢尾", "patch": "baadff", "shadow": "8673d9" }
+  ],
+  "layers": [
+    ["frontEars", "frontFlick", "forehead", "frontCheeks", "frontYawn", "chest"],
+    ["sideEars", "turnEars", "flickEars", "turnFlick", "sideMouth", "sideYawn"],
+    ["leftEars", "leftTurn", "leftFlick", "leftTurnFlick", "shoulder", "paw"],
+    ["sideIdle", "sideBlink", "sideHappy", "sideCheeks", "frontBand", "frontPads"],
+    ["eye", "blink", "smile", "lidPixel", "sideBand", "sidePad"],
+    ["phone", "touch", "drag", "swipe", "release", "phoneShoulder"],
+    ["centerPhone", "centerTouch", "centerDrag", "centerSwipe", "centerRelease", "phoneChest"]
+  ]
+}

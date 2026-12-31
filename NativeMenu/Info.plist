@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSScreenCaptureUsageDescription</key>
+  <string>拖动前在内存中缓存可见菜单栏图标，仅在本机保存已收纳的图标，不录制音频。跳过授权仍可收纳。</string>
+  <key>CFBundleName</key>
+  <string>iLand Community</string>
+  <key>CFBundleIdentifier</key>
+  <string>io.github.adslrfsw.iland.community</string>
+  <key>CFBundleDevelopmentRegion</key>
+  <string>en</string>
+</dict>
+</plist>
