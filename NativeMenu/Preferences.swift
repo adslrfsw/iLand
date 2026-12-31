@@ -11,5 +11,7 @@ enum AppIdentity {
 }
 
 extension UserDefaults {
-  @MainActor static let iLand = UserDefaults(suiteName: AppIdentity.preferences)!
+  // Foundation rejects the app's own bundle ID as an additional suite.
+  @MainActor static let iLand: UserDefaults = Bundle.main.bundleIdentifier == AppIdentity.preferences
+    ? .standard : UserDefaults(suiteName: AppIdentity.preferences)!
 }

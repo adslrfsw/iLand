@@ -1961,6 +1961,16 @@
         }
       }
     },
+    "自动找回" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatically recovered"
+          }
+        }
+      }
+    },
     "自动下载并安装" : {
       "localizations" : {
         "en" : {

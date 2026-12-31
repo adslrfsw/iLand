@@ -106,7 +106,7 @@ extension Launcher {
     playbackLayoutPending = false
     if !sameScreen { banner.hide() }
     let music = media.showsCompactPlayer
-    indicators.showCPU = !music && icons.active.contains { entries[$0].target == .cpu }
+    indicators.showCPU = !music && icons.active.contains { buttons[$0].entry.target == .cpu }
     indicators.needsDisplay = true
     let previousWidth = geometry.width
     geometry.update(on: screen, music: music, cpu: indicators.showCPU,

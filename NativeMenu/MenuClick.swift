@@ -4,6 +4,7 @@ import AppKit
 // Do not retarget it to another screen or a relaunched app after a suspension.
 @MainActor final class MenuClick {
   let entry: Extra
+  let overflow: MenuOverflow?
   let source: NSRunningApplication?
   let display: CGDirectDisplayID
   let bounds: CGRect
@@ -19,9 +20,10 @@ import AppKit
     return anchor
   }
 
-  init?(_ entry: Extra, screen: NSScreen, anchor: CGPoint?) {
+  init?(_ entry: Extra, screen: NSScreen, anchor: CGPoint?, overflow: MenuOverflow? = nil) {
     guard let display = screen.displayID else { return nil }
     self.entry = entry
+    self.overflow = overflow
     self.source = entry.app
     self.display = display
     self.bounds = CGDisplayBounds(display)
@@ -63,7 +65,7 @@ import AppKit
         owner.endInteraction(.menu) {
           if recovered && !Task.isCancelled { owner.snapshots.storeRecovered(entry) }
         }
-        if !Task.isCancelled, owner.hiding.policy?.hidden.contains(entry.bundle) == false, MenuSnapshot.eligible(entry) {
+        if overflow == nil, !Task.isCancelled, owner.hiding.policy?.hidden.contains(entry.bundle) == false, MenuSnapshot.eligible(entry) {
           owner.snapshots.schedule()
         }
       }
@@ -81,6 +83,14 @@ import AppKit
 
   private func open(in owner: Launcher) async -> String? {
     guard AXIsProcessTrusted() else { return localized("需要辅助功能权限") }
+    if let overflow {
+      guard overflow.display.id == display, overflow.display.frame == bounds,
+        source?.processIdentifier == overflow.pid, owner.hidingIssue == nil else { return localized("无法确认目标，已跳过") }
+      let current = await MenuOverflow.scan(on: overflow.display, excluding: owner.overflowExclusions)
+      guard isCurrent, current.contains(overflow), owner.hidingIssue == nil,
+        !owner.overflowExclusions.contains(entry.bundle) else { return localized("无法确认目标，已跳过") }
+      return await MenuBridge.open(self, live: owner.live)
+    }
     var revealed: AXUIElement?
     if let legacy = owner.hiding.spacer, entry.managed == true, let source {
       let click = legacy.prepareClick(entry, anchor: anchor, live: owner.live, presenter: presenter)
@@ -127,7 +137,7 @@ extension Launcher {
     if hiding.spacer != nil && updatingPolicy { notify(localized("正在整理菜单栏，请稍后再试")); return }
     let rect = panel.convertToScreen(sender.convert(sender.bounds, to: nil))
     let anchor = anchored ? CGPoint(x: rect.midX, y: panel.frame.minY - 2) : nil
-    guard let click = MenuClick(sender.entry, screen: screen, anchor: anchor) else { return }
+    guard let click = MenuClick(sender.entry, screen: screen, anchor: anchor, overflow: sender.overflow) else { return }
     beginInteraction(.menu)
     menuAction = click
     if !anchored && !pinned { expand(false) }

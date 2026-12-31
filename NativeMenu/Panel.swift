@@ -31,6 +31,7 @@ import AppKit
   let preview = DragPreview()
   let glyphs = MenuGlyphs()
   lazy var snapshots = MenuSnapshotCache(self)
+  var overflowTask: Task<Void, Never>?
   var menuReadings: Task<Void, Never>?
   var store = URL.applicationSupportDirectory.appending(path: AppIdentity.folder).appending(path: "items.json")
   var collection = MenuEntryStore()
@@ -278,6 +279,8 @@ import AppKit
     guard value != expanded else { return }
     if motion.switchFrom != nil { finishAnimation() }
     if !value {
+      overflowTask?.cancel()
+      overflowTask = nil
       hoveredButton = nil
       menuReadings?.cancel()
       menuReadings = nil

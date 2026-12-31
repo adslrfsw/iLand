@@ -100,6 +100,7 @@ struct MenuDisplay: Equatable {
   // even if permission or the original display returns before it finishes.
   func cancelInteraction() {
     generation &+= 1
+    owner.clearOverflow()
     owner.snapshots.cancel(clear: true)
     owner.needsPolicyRefresh = false
     owner.menuAction?.cancel()
@@ -163,6 +164,7 @@ struct MenuDisplay: Equatable {
       click.cancel()
     }
     owner.snapshots.cancel(clear: true)
+    owner.clearOverflow()
     preferredDisplay = screen.displayID
     if followsActiveBar, owner.panel.screen?.displayID != preferredDisplay,
       owner.commandDrag.dragging || owner.adding || owner.updatingPolicy {

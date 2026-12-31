@@ -28,15 +28,20 @@ extension NSPanel {
 
 @MainActor final class IslandButton: NSButton {
   let entry: Extra
-  var appName: String { entry.target?.stats == true ? "Stats" : entry.displayName }
+  let overflow: MenuOverflow?
+  var appName: String {
+    if overflow != nil { return entry.displayName + " · " + localized("自动找回") }
+    return entry.target?.stats == true ? "Stats" : entry.displayName
+  }
 
-  init(entry: Extra) {
+  init(entry: Extra, overflow: MenuOverflow? = nil) {
     self.entry = entry
+    self.overflow = overflow
     super.init(frame: entry.slotFrame)
     wantsLayer = true
     isBordered = false
     title = ""
-    setAccessibilityLabel(entry.label)
+    setAccessibilityLabel(overflow == nil ? entry.label : appName)
   }
 
   required init?(coder: NSCoder) { nil }
@@ -47,7 +52,7 @@ extension NSPanel {
     case .network: setAccessibilityLabel(localized("Stats · 上传 \(upper) · 下载 \(lower)"))
     case .cpu: setAccessibilityLabel("Stats · CPU \(lower)")
     case .some(let target): setAccessibilityLabel(target.displayName + " · " + stateValue.title)
-    case nil: setAccessibilityLabel(entry.label + (reading.map { " · " + $0 } ?? ""))
+    case nil: setAccessibilityLabel((overflow == nil ? entry.label : appName) + (reading.map { " · " + $0 } ?? ""))
     }
   }
 
@@ -114,6 +119,12 @@ extension NSPanel {
       NSBezierPath(roundedRect: bounds.insetBy(dx: 1, dy: 1), xRadius: 12, yRadius: 12).fill()
     }
     drawGlyph()
+    if overflow != nil {
+      NSColor.systemMint.setFill()
+      for dx: CGFloat in [-4, 0, 4] {
+        NSBezierPath(ovalIn: CGRect(x: bounds.midX + dx - 1, y: 1, width: 2, height: 2)).fill()
+      }
+    }
   }
 
   func drawGlyph() {

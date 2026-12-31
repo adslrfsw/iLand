@@ -434,6 +434,7 @@ if CommandLine.arguments.count == 3, CommandLine.arguments[1] == "--interrupt" {
   Localization.select(.simplified, in: prefs)
   try await checkEntryStorage(prefs)
   await withTestLauncher(defaults: prefs) { owner, _ in checkMenuIcons(owner) }
+  try await withTestLauncher(defaults: prefs, checkOverflow)
   checkObservedApps(prefs)
   await withTestLauncher(defaults: prefs, checkMenuClicks)
   checkFirstRunGuide(prefs)

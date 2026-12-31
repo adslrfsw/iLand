@@ -69,6 +69,7 @@ extension Launcher {
       motion.switchProgress = 1
       sizeWindow()
     }
+    if !expanded || !showsIcons { clearOverflow() }
     runningAppsPending = true
     flushPanelUpdates()
     layout(expanded ? 1 : 0)

@@ -243,6 +243,10 @@ enum MenuBridge {
     var bounds = click.sourceBar?.bounds ?? click.bounds
     var lockedItem = revealed
     func resolve() -> AXUIElement? {
+      if let overflow = click.overflow {
+        guard owner(of: overflow.node) == pid, frame(overflow.node).map(bounds.contains) == true else { return nil }
+        return overflow.node
+      }
       guard let node = entry.resolve(pid: pid, in: bounds) else { return nil }
       if let lockedItem, !CFEqual(lockedItem, node) { return nil }
       return node
@@ -250,7 +254,7 @@ enum MenuBridge {
     var overflow: OpenedOverflow?
     defer { overflow?.close() }
     let missingHere = resolve() == nil
-    if missingHere, click.sourceBar != nil { return localized("无法确认目标，已跳过") }
+    if missingHere, click.sourceBar != nil || click.overflow != nil { return localized("无法确认目标，已跳过") }
     if missingHere, NSScreen.screens.count > 1, !entry.hasKnownSiblings,
       let item = Extra.items(pid).onlyElement, owner(of: item) == pid,
       let frame = frame(item), let sourceBounds = click.bindSourceBar(for: frame) {

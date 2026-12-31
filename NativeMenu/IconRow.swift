@@ -14,7 +14,7 @@ extension Extra {
   }
 }
 
-// Indices always refer to the saved order, even when some apps are offline.
+// Saved slots keep their indices, even offline. Temporary shortcuts form a fixed suffix.
 struct IconLayout {
   let active: [Int]
   private(set) var frames: [CGRect]
@@ -85,17 +85,18 @@ struct IconLayout {
   }
 
   func moving(_ entries: [Extra], from source: Int, to destination: Int) -> [Extra]? {
+    guard entries.indices.contains(source), entries.indices.contains(destination) else { return nil }
     let order = order(moving: source, to: destination)
     guard order != active else { return nil }
     var updated = entries
-    for (slot, index) in zip(active, order) { updated[slot] = entries[index] }
+    for (slot, index) in zip(active, order) where entries.indices.contains(slot) { updated[slot] = entries[index] }
     return updated
   }
 }
 
 extension Launcher {
   func iconLayout(active: [Int]) -> IconLayout {
-    IconLayout(entries, active: active, width: geometry.width, widths: buttons.map(\.preferredWidth))
+    IconLayout(buttons.map(\.entry), active: active, width: geometry.width, widths: buttons.map(\.preferredWidth))
   }
 
   // Keep menu and drag indices stable until the interaction ends.
@@ -106,7 +107,7 @@ extension Launcher {
     }
     runningAppsPending = false
     let running = runningBundles()
-    let indices = entries.indices.filter { running.contains(entries[$0].bundle) }
+    let indices = buttons.indices.filter { running.contains(buttons[$0].entry.bundle) }
     if first || indices != icons.active {
       icons = iconLayout(active: indices)
       if let screen = panel.screen { attach(to: screen) } else { layoutIcons() }
@@ -119,6 +120,7 @@ extension Launcher {
   func refresh(first: Bool = false) {
     if !first && busy { return }
     syncRunningApps(first: first)
+    if !first { refreshOverflow() }
     refreshReadings()
     // No host statistics or network enumeration unless Stats is configured.
     let now = entries.contains { $0.target?.stats == true } ? SystemSample() : nil
@@ -160,7 +162,7 @@ extension Launcher {
 
   private func refreshReadings() {
     guard menuReadings == nil, expanded, showsIcons, !busy, status.isHidden, recovery.trusted else { return }
-    let visible = icons.active.map { buttons[$0] }.filter { MenuSnapshot.eligible($0.entry) }
+    let visible = icons.active.map { buttons[$0] }.filter { $0.overflow == nil && MenuSnapshot.eligible($0.entry) }
     guard !visible.isEmpty else { return }
     menuReadings = Task { [weak self] in
       let readings = await MenuReading.read(visible.map(\.entry))
@@ -180,38 +182,53 @@ extension Launcher {
     button.needsDisplay = true
   }
 
+  private func makeButton(_ entry: Extra, overflow: MenuOverflow? = nil, previous: [IslandButton] = []) -> IslandButton {
+    let b = IslandButton(entry: entry, overflow: overflow)
+    if entry.target == nil {
+      b.reading = previous.first(where: { $0.entry.sameItem(as: entry) })?.reading
+      if let png = entry.snapshotPNG, let image = MenuSnapshot.image(png) {
+        b.image = image
+      } else {
+        refreshGlyph(b)
+        Task { [weak b] in
+          await glyphs.prepare(entry)
+          if let b {
+            refreshGlyph(b)
+            if !b.isHidden, b.frame.width != b.preferredWidth {
+              runningAppsPending = true
+              flushPanelUpdates()
+            }
+          }
+        }
+      }
+    }
+    b.target = self
+    b.action = #selector(open(_:))
+    content.addSubview(b)
+    return b
+  }
+
   func rebuild() {
+    overflowTask?.cancel()
+    overflowTask = nil
     clearIconHover()
     menuReadings?.cancel()
     menuReadings = nil
     let previous = buttons
     buttons.forEach { $0.removeFromSuperview() }
-    buttons = entries.map { entry in
-      let b = IslandButton(entry: entry)
-      if entry.target == nil {
-        b.reading = previous.first(where: { $0.entry.sameItem(as: entry) })?.reading
-        if let png = entry.snapshotPNG, let image = MenuSnapshot.image(png) {
-          b.image = image
-        } else {
-          refreshGlyph(b)
-          Task { [weak b] in
-            await glyphs.prepare(entry)
-            if let b {
-              refreshGlyph(b)
-              if !b.isHidden, b.frame.width != b.preferredWidth {
-                runningAppsPending = true
-                flushPanelUpdates()
-              }
-            }
-          }
-        }
-      }
-      b.target = self
-      b.action = #selector(open(_:))
-      content.addSubview(b)
-      return b
-    }
+    buttons = entries.map { makeButton($0, previous: previous) }
     refresh(first: true)
+  }
+
+  // Touch only the temporary suffix. Keep the saved buttons and their live
+  // readings intact when a changing menu title makes another icon overflow.
+  func showOverflow(_ items: [MenuOverflow]) {
+    guard !busy, items != buttons.compactMap(\.overflow) else { return }
+    clearIconHover()
+    buttons.dropFirst(entries.count).forEach { $0.removeFromSuperview() }
+    buttons.removeAll { $0.overflow != nil }
+    buttons += items.map { makeButton($0.entry, overflow: $0) }
+    syncRunningApps(first: true)
   }
 
   func layoutIcons() {

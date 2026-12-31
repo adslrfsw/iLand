@@ -93,7 +93,7 @@ extension Launcher {
   // The island owns this drag until mouse-up, even when the pointer leaves the panel.
   func trackReorder(_ button: IslandButton, down: NSEvent) {
     guard !busy, let screen = panel.screen,
-      let source = buttons.firstIndex(of: button)
+      let source = buttons.firstIndex(of: button), entries.indices.contains(source)
     else { return }
     beginInteraction(.reorder)
     let generation = recovery.generation
@@ -154,7 +154,7 @@ extension Launcher {
         hint.textColor = overBar ? .systemMint : .lightGray
         return
       }
-      let target = icons.destination(at: point)
+      let target = icons.destination(at: point).flatMap { entries.indices.contains($0) ? $0 : nil }
       if up {
         if let target { phase = .dropped(target) }
         return
