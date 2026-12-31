@@ -32,7 +32,7 @@ import AppKit
   let glyphs = MenuGlyphs()
   lazy var snapshots = MenuSnapshotCache(self)
   var menuReadings: Task<Void, Never>?
-  var store = URL.applicationSupportDirectory.appending(path: "iLand Community/items.json")
+  var store = URL.applicationSupportDirectory.appending(path: AppIdentity.folder).appending(path: "items.json")
   var collection = MenuEntryStore()
   lazy var runningBundles = { [recovery] in recovery.runningBundles() }
   var icons = IconLayout([], active: [], width: 480)

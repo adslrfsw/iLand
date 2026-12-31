@@ -1,25 +1,37 @@
 import Foundation
 
-enum AppLanguage: String, CaseIterable {
-  case system, simplified = "zh-Hans", english = "en"
+struct AppLanguage: Hashable, CaseIterable {
+  let rawValue: String
+  private init(_ code: String) { rawValue = code }
+
+  static let system = Self("system")
+  static let simplified = Self("zh-Hans")
+  static let english = Self("en")
+  static let allCases = [system] + supported(in: Bundle.main.infoDictionary)
+
+  static func supported(in info: [String: Any]?) -> [Self] {
+    guard let codes = info?["CFBundleLocalizations"] as? [String] else { return [.simplified, .english] }
+    return codes.map(Self.init)
+  }
 
   // Autonyms keep the picker usable even after choosing an unfamiliar language.
   @MainActor var title: String {
-    switch self {
-    case .system: localized("跟随系统")
-    case .simplified: "简体中文"
-    case .english: "English"
-    }
+    if self == .system { return localized("跟随系统") }
+    let locale = Locale(identifier: rawValue)
+    return locale.localizedString(forIdentifier: rawValue)?.capitalized(with: locale) ?? rawValue
   }
 
   func resolved(using preferences: [String] = Locale.preferredLanguages) -> Self {
     guard self == .system else { return self }
     for tag in preferences {
-      switch Locale.Language(identifier: tag).languageCode?.identifier {
-      case "zh": return .simplified
-      case "en": return .english
-      default: continue
+      let language = Locale.Language(identifier: tag)
+      guard let code = language.languageCode?.identifier else { continue }
+      if let script = language.script?.identifier,
+         let match = Self.allCases.first(where: { $0.rawValue == "\(code)-\(script)" }) {
+        return match
       }
+      if code == "zh" { return .simplified }
+      if let match = Self.allCases.first(where: { $0.rawValue == code && $0 != .system }) { return match }
     }
     return .english
   }
@@ -33,7 +45,8 @@ enum AppLanguage: String, CaseIterable {
   private(set) static var bundle = resources(for: language)
 
   static func load(from defaults: UserDefaults) {
-    selection = AppLanguage(rawValue: defaults.string(forKey: key) ?? "") ?? .system
+    let saved = defaults.string(forKey: key)
+    selection = AppLanguage.allCases.first { $0.rawValue == saved } ?? .system
     refresh()
   }
 

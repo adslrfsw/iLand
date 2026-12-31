@@ -8,7 +8,7 @@ setopt extendedglob
 flags=("${iland_swift_flags[@]}" "${iland_product_flags[@]}")
 case ${1:-} in
   --app)
-    pid=$(pgrep -fx '/Applications/iLand Community[.]app/Contents/MacOS/iLand' || true)
+    pid=$(pgrep -f '^/Applications/iLand( Community)?[.]app/Contents/MacOS/iLand( |$)' || true)
     [[ "$pid" == <1-> ]] || { echo '请先运行一个安装版 iLand。' >&2; exit 1; }
     swiftc "${flags[@]}" -D MEASURE_INSTALLED Tests/Performance/main.swift -o "$work/check"
     "$work/check" "$pid" "${2:-100}"

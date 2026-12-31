@@ -13,8 +13,11 @@
 - [面板和状态](NativeMenu/Panel.swift)、[收纳策略](NativeMenu/Visibility.swift)、[跨屏布局](NativeMenu/StatusLayout.swift)
 - [媒体会话](NativeMenu/Playback.swift)、[播放界面](NativeMenu/PlayerView.swift)、[像素猫动作](NativeMenu/PixelPet.swift)
 - [语言选择](NativeMenu/Localization.swift)、[字符串目录](NativeMenu/Localizable.xcstrings)、[像素猫图集](NativeMenu/Assets/Kitten/)
+- [构建设置与应用包组装](scripts/app-build.zsh)、[社区版构建入口](scripts/package.command)
 
 新增界面文案时，用简体中文写原文，运行 `./scripts/localize.command --sync` 同步目录，再补全英文译文，运行 `./scripts/localize.command --check`。图集使用 24 × 20 像素的透明单元格，按清单逐行排列。颜色、镜像和动作由 [PixelPet 测试](Tests/PixelPet/main.swift) 验证。
+
+不同发行版使用同一套 Swift 源码。默认构建使用本仓库的社区版资源。其他发行版可在构建时提供独立的 `Info.plist`、图标、猫咪图集和补充译文。语言选项按 `CFBundleLocalizations` 排序。使用自己的应用标识、偏好设置域和收纳目录，避免与其他安装共用数据。
 
 ## 测试与隐私
 

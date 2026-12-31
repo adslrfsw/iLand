@@ -6,7 +6,7 @@ let suite = "iLand.PetTest." + UUID().uuidString
 let defaults = UserDefaults(suiteName: suite)!
 defer { defaults.removePersistentDomain(forName: suite) }
 let pet = PixelPet(defaults: defaults)
-precondition(pet.side == .right && pet.skin.id == "seafoam")
+precondition(pet.side == .right && pet.skin.id == Kitten.bundled[0].id)
 let row = CGRect(x: 100, y: 0, width: 330, height: 38)
 pet.position(beside: row, notchWidth: 220, progress: 0)
 precondition(pet.frame.midX > row.maxX && pet.frame.minX == row.maxX - 3 && pet.offset > 0)

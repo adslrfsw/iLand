@@ -279,7 +279,7 @@ private struct SettingsPage: View {
       VStack(alignment: .leading, spacing: 5) {
         HStack(spacing: 8) {
           Image(nsImage: NSApp.applicationIconImage).resizable().frame(width: 40, height: 40)
-          Text(verbatim: "iLand Community").font(.headline)
+          Text(verbatim: AppIdentity.name).font(.headline)
         }.padding(.bottom, 14)
         ForEach(SettingsTab.allCases, id: \.self) { item in
           let label = item.label
@@ -347,7 +347,7 @@ private struct SettingsPage: View {
   private var about: some View {
     VStack(spacing: 8) {
       Image(nsImage: NSApp.applicationIconImage).resizable().frame(width: 88, height: 88)
-      Text(verbatim: "iLand Community").font(.title.bold())
+      Text(verbatim: AppIdentity.name).font(.title.bold())
       let info = Bundle.main.infoDictionary
       let version = info?["CFBundleShortVersionString"] as? String
       let build = info?["CFBundleVersion"] as? String
